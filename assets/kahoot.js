@@ -1,1 +1,17 @@
-(()=>{const links={m01: "",\nm02: "",\nm03: "",\nm04: "",\nm05: "",\nm06: "",\nm07: "",\nm08: "",\nm09: "",\nm10: "",\nm11: "",\nm12: "",\nm13: "",\nm14: "",\nm15: "",\nm16: "",\nm17: ""};const key=(location.pathname.split('/').pop()||'').replace(/\.html$/,'');if(!(key in links))return;const section=document.querySelector('#kahoot'),p=document.querySelector('#kahoot-status');section.hidden=false;if(links[key]){try{const u=new URL(links[key]);if(u.protocol!=='https:')return;const a=document.createElement('a');a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';a.textContent='Lancer le Kahoot du module →';p.replaceChildren(a)}catch{}}})();
+(()=>{const links={m01: "",
+m02: "",
+m03: "",
+m04: "",
+m05: "",
+m06: "",
+m07: "",
+m08: "",
+m09: "",
+m10: "",
+m11: "",
+m12: "",
+m13: "",
+m14: "",
+m15: "",
+m16: "",
+m17: ""};const key=(location.pathname.split('/').pop()||'').replace(/\.html$/,'');if(!(key in links))return;const section=document.querySelector('#kahoot-slot'),p=document.querySelector('#kahoot-status');section.hidden=false;section.id='kahoot';if(location.hash==='#kahoot')section.scrollIntoView();if(links[key]){try{const u=new URL(links[key]);if(u.protocol!=='https:')return;const a=document.createElement('a');a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';a.textContent='Lancer le Kahoot du module →';p.replaceChildren(a)}catch{}}})();
