@@ -2,7 +2,7 @@
 
 Produit par Maha Naceur
 
-Les TP officiels Cisco restent sur NetAcad. Chaque module contient trois applications complémentaires originales avec corrections dépliables. Les corrections sont publiques : ne pas les utiliser comme corrigés d’évaluation confidentielle. Les fichiers Packet Tracer doivent être créés par les étudiants ou fournis par l’enseignante depuis les ressources autorisées. Les activités n’ont pas été exécutées dans Packet Tracer.
+Les TP officiels Cisco restent sur NetAcad. Chaque module contient trois applications complémentaires originales avec corrections dépliables. Les corrections sont publiques : ne pas les utiliser comme corrigés d’évaluation confidentielle. Les fichiers Packet Tracer doivent être créés par les étudiants ou fournis par l’instructeur depuis les ressources autorisées. Les activités n’ont pas été exécutées dans Packet Tracer.
 
 ## Progression
 

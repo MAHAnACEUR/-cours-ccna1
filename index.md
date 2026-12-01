@@ -2,6 +2,15 @@
 
 <div class="hero"><h2>Comprendre. Configurer. Dépanner.</h2><p>Un parcours progressif pour apprendre les réseaux, du premier câble au premier réseau d’entreprise.</p><p><a href="m01.html">Commencer le parcours →</a></p></div>
 
+## Votre parcours pédagogique
+
+<div class="learning-grid">
+<a class="learning-card theory" href="parcours.html#theorie"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5c-3-3-7-3-10-2v16c4-1 7 0 10 2 3-2 6-3 10-2V3c-3-1-7-1-10 2zm0 0v16"/></svg><strong>Cours théorique</strong><span>Explications détaillées, illustrations, animations et exemples.</span></a>
+<a class="learning-card practice" href="parcours.html#pratique"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="16" y="16" width="6" height="6" rx="1"/><path d="M12 8v4H5v4m7-4h7v4"/></svg><strong>Travaux pratiques</strong><span>Énoncés originaux, topologies Packet Tracer et activités officielles sur NetAcad.</span></a>
+<a class="learning-card training" href="parcours.html#entrainement"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 17 14-14 4 4L7 21H3zm11-11 4 4M3 3l18 18m-18-14 4-4"/></svg><strong>Entraînement</strong><span>Exercices progressifs, simulateurs et fiches mémo.</span></a>
+<a class="learning-card kahoot" href="parcours.html#kahoot"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 6h10c3 0 5 5 5 9s-3 5-6 1H8c-3 4-6 3-6-1s2-9 5-9zM6 11h6m-3-3v6m8-3h.01m3 2h.01"/></svg><strong>Challenge Kahoot!</strong><span>Évaluation ludique des connaissances acquises.</span></a>
+</div>
+
 ## Les 17 modules
 
 <div class="module-grid">
