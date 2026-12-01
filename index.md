@@ -1,26 +1,28 @@
 # Introduction to Networks
 
-Apprendre à concevoir, configurer et dépanner un réseau informatique, depuis les supports physiques jusqu’aux applications.
+<div class="hero"><h2>Comprendre. Configurer. Dépanner.</h2><p>Un parcours progressif pour apprendre les réseaux, du premier câble au premier réseau d’entreprise.</p><p><a href="m01.html">Commencer le parcours →</a></p></div>
 
-## Parcours pédagogique
+## Les 17 modules
 
-1. [Les réseaux aujourd’hui](m01.html)
-2. [Configuration initiale des commutateurs et terminaux](m02.html)
-3. [Protocoles et modèles](m03.html)
-4. [Couche physique](m04.html) — plan à développer
-5. [Systèmes de numération](m05.html) — plan à développer
-6. [Couche liaison de données](m06.html) — plan à développer
-7. [Commutation Ethernet](m07.html) — plan à développer
-8. [Couche réseau](m08.html) — plan à développer
-9. [Résolution d’adresses](m09.html) — plan à développer
-10. [Configuration initiale d’un routeur](m10.html) — plan à développer
-11. [Adressage IPv4](m11.html) — plan à développer
-12. [Adressage IPv6](m12.html) — plan à développer
-13. [ICMP](m13.html) — plan à développer
-14. [Couche transport](m14.html) — plan à développer
-15. [Couche application](m15.html) — plan à développer
-16. [Fondamentaux de la sécurité réseau](m16.html) — plan à développer
-17. [Construction d’un petit réseau](m17.html) — plan à développer
+<div class="module-grid">
+<a class="module-card" href="m01.html"><small>MODULE 01</small><strong>Les réseaux aujourd’hui</strong><span>Cours · TP · Autoévaluation</span></a>
+<a class="module-card" href="m02.html"><small>MODULE 02</small><strong>Configuration initiale des commutateurs et terminaux</strong><span>Cours · TP · Autoévaluation</span></a>
+<a class="module-card" href="m03.html"><small>MODULE 03</small><strong>Protocoles et modèles</strong><span>Cours · TP · Autoévaluation</span></a>
+<a class="module-card" href="m04.html"><small>MODULE 04</small><strong>Couche physique</strong><span>Cours · TP · Autoévaluation</span></a>
+<a class="module-card" href="m05.html"><small>MODULE 05</small><strong>Systèmes de numération</strong><span>Cours · TP · Autoévaluation</span></a>
+<a class="module-card" href="m06.html"><small>MODULE 06</small><strong>Couche liaison de données</strong><span>Cours · TP · Autoévaluation</span></a>
+<a class="module-card" href="m07.html"><small>MODULE 07</small><strong>Commutation Ethernet</strong><span>Cours · TP · Autoévaluation</span></a>
+<a class="module-card" href="m08.html"><small>MODULE 08</small><strong>Couche réseau</strong><span>Plan provisoire</span></a>
+<a class="module-card" href="m09.html"><small>MODULE 09</small><strong>Résolution d’adresses</strong><span>Plan provisoire</span></a>
+<a class="module-card" href="m10.html"><small>MODULE 10</small><strong>Configuration initiale d’un routeur</strong><span>Plan provisoire</span></a>
+<a class="module-card" href="m11.html"><small>MODULE 11</small><strong>Adressage IPv4</strong><span>Plan provisoire</span></a>
+<a class="module-card" href="m12.html"><small>MODULE 12</small><strong>Adressage IPv6</strong><span>Plan provisoire</span></a>
+<a class="module-card" href="m13.html"><small>MODULE 13</small><strong>ICMP</strong><span>Plan provisoire</span></a>
+<a class="module-card" href="m14.html"><small>MODULE 14</small><strong>Couche transport</strong><span>Plan provisoire</span></a>
+<a class="module-card" href="m15.html"><small>MODULE 15</small><strong>Couche application</strong><span>Plan provisoire</span></a>
+<a class="module-card" href="m16.html"><small>MODULE 16</small><strong>Fondamentaux de la sécurité réseau</strong><span>Plan provisoire</span></a>
+<a class="module-card" href="m17.html"><small>MODULE 17</small><strong>Construction d’un petit réseau</strong><span>Plan provisoire</span></a>
+</div>
 
 ## Ressources
 
