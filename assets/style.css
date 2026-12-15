@@ -49,3 +49,33 @@ body{line-height:1.7}main{box-shadow:var(--card-shadow);border-radius:18px}h2{fo
 @media(max-width:850px){#toggle-plan{left:0;top:50%;width:30px;height:52px}main#content,:root.plan-hidden main#content{margin-left:38px}}
 @media(prefers-reduced-motion:reduce){#toggle-plan svg{transition:none}}
 @media print{#toggle-plan{display:none!important}:root.plan-hidden main#content,main#content{margin:0}}
+
+/* M12 — démonstration sur un écran, commandes toujours accessibles */
+#v6-migration-lab{padding:clamp(12px,1.8vw,24px);min-width:0;display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:12px}
+#v6-migration-lab .migration-toolbar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 12px;align-items:center}
+#v6-migration-lab .migration-toolbar h3{font-size:clamp(16px,1.5vw,22px);margin:0}
+#v6-migration-lab .migration-toolbar h4{grid-column:1/-1;margin:0;font-size:clamp(16px,1.6vw,23px)}
+#v6-migration-lab .migration-toolbar progress{grid-column:1/-1;height:7px}
+#v6-migration-lab .migration-navigation{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+#v6-migration-lab .migration-navigation select{flex:1 1 200px;min-width:0;max-width:100%;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--fg);font:inherit}
+#v6-migration-lab button{font-size:14px;padding:7px 10px}
+#v6-migration-lab .migration-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#v6-migration-lab .migration-stage{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(12px,2vw,28px);min-height:0;align-items:start}
+#v6-migration-lab .migration-visual{min-width:0;display:flex;flex-direction:column;gap:10px;min-height:0}
+#v6-migration-lab .migration-visual p{font-size:clamp(14px,1.15vw,18px);line-height:1.55;margin:0}
+#v6-migration-lab .migration-visual svg{display:block;width:100%;height:auto;max-height:46vh;min-height:0;border:1px solid var(--line);border-radius:12px;background:var(--paper);padding:4px}
+#v6-migration-lab .migration-comments{min-width:0;display:grid;gap:12px;overflow:auto;max-height:53vh;padding-right:8px;overscroll-behavior:contain}
+#v6-migration-lab .migration-comments section{border-left:3px solid #2563eb;padding:4px 12px;background:var(--subtle,var(--paper));border-radius:4px}
+#v6-migration-lab .migration-comments section:nth-child(2){border-color:#7c3aed}
+#v6-migration-lab .migration-comments section:nth-child(3){border-color:#087f85}
+#v6-migration-lab .migration-comments h4{margin:0 0 5px;font-size:clamp(14px,1.1vw,17px)}
+#v6-migration-lab .migration-comments p{margin:4px 0;font-size:clamp(13px,1.05vw,16px);line-height:1.5}
+#v6-migration-lab .migration-footer{display:flex;gap:12px;flex-wrap:wrap;font-size:13px;border-top:1px solid var(--line);padding-top:8px}
+#v6-migration-lab.migration-present{position:fixed;inset:0;z-index:1000;margin:0;border:0;border-radius:0;background:var(--paper);height:100dvh;overflow:auto;padding:clamp(14px,2vw,32px)}
+#v6-migration-lab.migration-present .migration-stage{align-items:stretch}
+#v6-migration-lab.migration-present .migration-comments{max-height:none;min-height:0;align-content:start}
+#v6-migration-lab.migration-present .migration-visual{overflow:auto}
+#v6-migration-lab.migration-present .migration-visual svg{flex:1;max-height:100%;object-fit:contain}
+@media(min-width:1050px) and (min-height:640px){#v6-migration-lab:not(.migration-present){max-height:calc(100dvh - 92px);min-height:560px}#v6-migration-lab:not(.migration-present) .migration-comments{max-height:100%}#v6-migration-lab:not(.migration-present) .migration-stage{align-items:stretch;overflow:hidden}}
+@media(max-width:900px){#v6-migration-lab .migration-stage{grid-template-columns:minmax(0,1fr)}#v6-migration-lab .migration-comments{max-height:none;overflow:visible}#v6-migration-lab.migration-present{display:block}#v6-migration-lab.migration-present .migration-toolbar{position:sticky;top:0;background:var(--paper);z-index:2;padding-bottom:8px}#v6-migration-lab.migration-present .migration-visual{overflow:visible}#v6-migration-lab.migration-present .migration-visual svg{max-height:45vh}}
+@media print{#v6-migration-lab .migration-toolbar button,#v6-migration-lab .migration-navigation{display:none}#v6-migration-lab .migration-comments{max-height:none;overflow:visible}}
