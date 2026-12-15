@@ -35,9 +35,9 @@ step('Envoyer NS (type 135)','La sollicitation atteint le groupe multicast ; le 
 step('Recevoir NA (type 136)','Le voisin répond normalement en unicast avec son adresse de liaison.',()=>network(['Poste','Voisin cible'],[0,1])+arrow(590,70,170,70)+txt(380,45,'NA → poste')),
 step('Alimenter le cache','Le poste peut désormais construire la trame Ethernet destinée au voisin.',()=>network(['Poste','Voisin cible'],[0,1])+arrow(170,70,590,70)+txt(380,45,'Paquet IPv6 dans une trame Ethernet'))],
 subnets:()=>[
-step('Préfixe attribué','Le campus reçoit 2001:db8:abcd::/48 (documentation).',()=>box(150,45,460,'2001:db8:abcd::/48',blue)+txt(380,140,'48 bits fixes')),
+step('Préfixe attribué','L’entreprise reçoit 2001:db8:abcd::/48 (documentation).',()=>box(150,45,460,'2001:db8:abcd::/48',blue)+txt(380,140,'48 bits fixes')),
 step('Réserver le Subnet ID','64 − 48 = 16 bits pour identifier les sous-réseaux.',()=>box(20,50,270,'Préfixe : 48 bits')+box(295,50,145,'ID : 16 bits',purple)+box(445,50,295,'Interface : 64 bits',teal)+txt(380,140,'2¹⁶ = 65 536 réseaux /64')),
-step('Attribuer les réseaux','Quatre LAN distincts, chacun avec son propre /64.',()=>box(220,15,320,'2001:db8:abcd::/48')+['Étudiants','Formateurs','Serveurs','Invités'].map((s,i)=>{const x=95+i*190;return line(380,59,x,110)+box(x-85,110,170,s,teal)+txt(x,180,':'+(i+1)+'::/64')}).join('')),
+step('Attribuer les réseaux','Quatre LAN distincts, chacun avec son propre /64.',()=>box(220,15,320,'2001:db8:abcd::/48')+['Administration','Utilisateurs','Serveurs','Invités'].map((s,i)=>{const x=95+i*190;return line(380,59,x,110)+box(x-85,110,170,s,teal)+txt(x,180,':'+(i+1)+'::/64')}).join('')),
 step('Adresser les interfaces','Chaque LAN /64 dispose de 64 bits d’identifiant d’interface.',()=>box(45,40,330,'2001:db8:abcd:1',blue)+box(380,40,335,'0000:0000:0000:0010',teal)+txt(380,135,'2⁶⁴ combinaisons par /64'))],
 interlan:()=>[
 step('Comparer les réseaux','PC A : 2001:db8:cafe:1::10 ; PC B : 2001:db8:cafe:2::10.',()=>network(['PC A / LAN 1','Routeur R1','PC B / LAN 2'],[0])+txt(380,45,'Destination hors du lien local')),
